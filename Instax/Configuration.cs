@@ -36,6 +36,8 @@ public sealed class Configuration : IPluginConfiguration
     /// <summary>Frames to render with the eye camera before the shutter fires.</summary>
     public int SettleFrames { get; set; } = 3;
 
+    public float BrightnessFactor { get; set; } = 1.75f;
+
     /// <summary>Slide the print in from the top of the screen after a photo.</summary>
     public bool ShowSlideIn { get; set; } = true;
 

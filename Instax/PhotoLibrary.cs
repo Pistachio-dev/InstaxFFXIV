@@ -42,7 +42,7 @@ public static class PhotoLibrary
             .ToList();
 
     /// <summary>Builds a print from a screenshot file and saves it. Returns the print's path.</summary>
-    public static async Task<string> CreatePrintAsync(string screenshotPath, DateTime takenAt, CancellationToken ct)
+    public static async Task<string> CreatePrintAsync(string screenshotPath, DateTime takenAt, Configuration config,CancellationToken ct)
     {
         using var photo = await Image.LoadAsync<Rgba32>(screenshotPath, ct);
 
@@ -53,6 +53,7 @@ public static class PhotoLibrary
             Mode = ResizeMode.Crop, // fill the frame, cropping the sides of wide screenshots
             Position = AnchorPositionMode.Center,
         }));
+        photo.Mutate(x => x.Brightness(config.BrightnessFactor));
 
         using var print = new Image<Rgba32>(PrintWidth, PrintHeight, PaperColor);
         print.Mutate(x => x.DrawImage(photo, new Point(SideBorder, TopBorder), 1f));

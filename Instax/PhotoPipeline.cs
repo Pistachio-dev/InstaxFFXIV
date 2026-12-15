@@ -41,7 +41,7 @@ public sealed class PhotoPipeline : IDisposable
             }
 
             var takenAt = DateTimeOffset.FromUnixTimeMilliseconds(timestampMs).LocalDateTime;
-            var print = await PhotoLibrary.CreatePrintAsync(screenshot, takenAt, ct);
+            var print = await PhotoLibrary.CreatePrintAsync(screenshot, takenAt, Plugin.Config,ct);
             Plugin.Log.Info($"Print saved: {print} (from {screenshot})");
 
             if (Plugin.Config.ShowSlideIn)

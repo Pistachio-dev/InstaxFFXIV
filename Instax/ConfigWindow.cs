@@ -52,6 +52,9 @@ public sealed class ConfigWindow : Window
         var frames = cfg.SettleFrames;
         if (ImGui.SliderInt("Settle frames", ref frames, 1, 30)) { cfg.SettleFrames = frames; changed = true; }
 
+        var brightnessFactor = cfg.BrightnessFactor;
+        if (ImGui.SliderFloat("Brightness factor", ref brightnessFactor, 0.1f, 5.0f, "%.2f")) { cfg.BrightnessFactor = brightnessFactor; changed = true; }
+
         ImGui.Separator();
         ImGui.TextUnformatted("After the photo");
 
