@@ -1,5 +1,11 @@
 [
   {
+    "AssemblyVersion": "0.1.1.1",
+    "DalamudApiLevel": 15,
+    "ChangeLog": "- Updated how camera is positioned and screenshots taken.\n- Added brightness multiplier\n-Added icon",
+    "IsTest": false
+  },
+  {
     "AssemblyVersion": "0.1.1.0",
     "DalamudApiLevel": 15,
     "ChangeLog": "- Updated how camera is positioned and screenshots taken.\n- Added brightness multiplier",

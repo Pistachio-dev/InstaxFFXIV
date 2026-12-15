@@ -13,13 +13,13 @@
       "polaroid",
       "fujifilm"
     ],
+    "IconUrl": "https://raw.githubusercontent.com/Pistachio-dev/InstaxFFXIV/refs/heads/master/Instax/instaxIcon.png",
     "DalamudApiLevel": 15,
-    "AssemblyVersion": "0.1.1.0",
-    "Changelog": "- Updated how camera is positioned and screenshots taken.\n- Added brightness multiplier",
-    "DownloadLinkInstall": "https://github.com/Pistachio-dev/InstaxFFXIV/releases/download/0.1.1.0_release/Instax.zip",
-    "DownloadLinkUpdate": "https://github.com/Pistachio-dev/InstaxFFXIV/releases/download/0.1.1.0_release/Instax.zip",
-    "LastUpdate": 1797369576,
-    "InternalName": "Instax",
-    "IconUrl": "https://raw.githubusercontent.com/Pistachio-dev/InstaxFFXIV/refs/heads/master/Instax/instaxIcon.png"
+    "AssemblyVersion": "0.1.1.1",
+    "Changelog": "- Updated how camera is positioned and screenshots taken.\n- Added brightness multiplier\n-Added icon",
+    "DownloadLinkInstall": "https://github.com/Pistachio-dev/InstaxFFXIV/releases/download/0.1.1.1_release/Instax.zip",
+    "DownloadLinkUpdate": "https://github.com/Pistachio-dev/InstaxFFXIV/releases/download/0.1.1.1_release/Instax.zip",
+    "LastUpdate": 1797370666,
+    "InternalName": "Instax"
   }
 ]
