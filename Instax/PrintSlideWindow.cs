@@ -4,6 +4,7 @@ using System.Numerics;
 using Dalamud.Bindings.ImGui;
 using Dalamud.Interface.Utility;
 using Dalamud.Interface.Windowing;
+using Serilog;
 
 namespace Instax;
 
@@ -13,7 +14,8 @@ namespace Instax;
 /// </summary>
 public sealed class PrintSlideWindow : Window
 {
-    private const float SlideInSeconds = 0.9f;
+    private const float SlideInDelayInSeconds = 0.9f; // seconds after the emote before the slide starts
+    private const float SlideInSeconds = 3.5f;
     private const float DevelopSeconds = 2.8f;
     private const float HoldSeconds = 4.0f;
     private const float SlideOutSeconds = 0.6f;
@@ -44,12 +46,16 @@ public sealed class PrintSlideWindow : Window
         var t = (float)clock.Elapsed.TotalSeconds;
 
         float visible; // 0 = hidden above the screen, 1 = fully down
-        if (t < SlideInSeconds)
-            visible = EaseOut(t / SlideInSeconds);
-        else if (t < SlideInSeconds + DevelopSeconds + HoldSeconds)
+        if (t < SlideInDelayInSeconds)
+        {
+            visible = -1f;
+        }
+        else if (t < SlideInSeconds + SlideInDelayInSeconds)
+            visible = EaseOut((t - SlideInDelayInSeconds) / SlideInSeconds);
+        else if (t < SlideInDelayInSeconds + SlideInSeconds + DevelopSeconds + HoldSeconds)
             visible = 1f;
-        else
-            visible = 1f - EaseIn(Math.Min(1f, (t - SlideInSeconds - DevelopSeconds - HoldSeconds) / SlideOutSeconds));
+        else            
+            visible = 1f - EaseIn(Math.Min(1f, (t - SlideInDelayInSeconds - SlideInSeconds - DevelopSeconds - HoldSeconds) / SlideOutSeconds));
 
         var viewport = ImGui.GetMainViewport();
         Position = viewport.Pos + new Vector2(LeftMargin * ImGuiHelpers.GlobalScale, -size.Y + size.Y * visible);
@@ -74,7 +80,7 @@ public sealed class PrintSlideWindow : Window
             clock.Start();
 
         var t = (float)clock.Elapsed.TotalSeconds;
-        if (t > SlideInSeconds + DevelopSeconds + HoldSeconds + SlideOutSeconds)
+        if (t > SlideInDelayInSeconds + SlideInSeconds + DevelopSeconds + HoldSeconds + SlideOutSeconds)
         {
             IsOpen = false;
             clock.Reset();
