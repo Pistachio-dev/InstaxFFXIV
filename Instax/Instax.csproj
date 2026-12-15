@@ -1,0 +1,19 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.2.0.0</Version>
+    <Description>When you use /photograph, moves the camera to your character's eyes and takes a screenshot.</Description>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SixLabors.ImageSharp" Version="3.1.12" />
+    <PackageReference Include="BCnEncoder.Net" Version="2.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Left part of the "Sign Holding [Hum] [Mittens]" sign texture; the photo fills the rest. From the Polaroid plugin. -->
+    <Content Include="Assets\sign_wood.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,7 @@
+{
+  "Author": "Pistachio",
+  "Name": "Instax",
+  "Punchline": "Take a real photo when you /photograph.",
+  "Description": "When your character uses the /photograph emote, the camera is moved to your character's eyes, looking where they look, and a picture is taken. You can show the photo with the Hold Sign mod.\n\n/instax opens settings, /instax snap takes a shot right now.",
+  "Tags": [ "screenshot", "camera", "emote", "photograph", "instax", "polaroid", "fujifilm" ]
+}
