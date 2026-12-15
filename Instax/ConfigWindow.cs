@@ -47,7 +47,7 @@ public sealed class ConfigWindow : Window
         if (ImGui.SliderFloat("Pitch adjust (deg)", ref pitch, -45f, 45f, "%.0f")) { cfg.PitchOffset = pitch; changed = true; }
 
         var forward = cfg.ForwardOffset;
-        if (ImGui.SliderFloat("Lens forward offset (yalms)", ref forward, 0f, 0.5f, "%.2f")) { cfg.ForwardOffset = forward; changed = true; }
+        if (ImGui.SliderFloat("Lens forward offset (yalms)", ref forward, 0f, 25f, "%.2f")) { cfg.ForwardOffset = forward; changed = true; }
 
         var frames = cfg.SettleFrames;
         if (ImGui.SliderInt("Settle frames", ref frames, 1, 30)) { cfg.SettleFrames = frames; changed = true; }
