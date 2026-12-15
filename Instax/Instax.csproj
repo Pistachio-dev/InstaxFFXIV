@@ -15,5 +15,6 @@
     <Content Include="Assets\sign_wood.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="NewestRelease.json" />
   </ItemGroup>
 </Project>
