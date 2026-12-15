@@ -1,0 +1,24 @@
+[
+  {
+    "Author": "Pistachio",
+    "Name": "Instax",
+    "Punchline": "Take a real photo when you /photograph.",
+    "Description": "When your character uses the /photograph emote, the camera is moved to your character's eyes, looking where they look, and a picture is taken. You can show the photo with the Hold Sign mod.\n\n/instax opens settings, /instax snap takes a shot right now.",
+    "Tags": [
+      "screenshot",
+      "camera",
+      "emote",
+      "photograph",
+      "instax",
+      "polaroid",
+      "fujifilm"
+    ],
+    "DalamudApiLevel": 15,
+    "AssemblyVersion": "0.1.0.0",
+    "Changelog": "- Updated how camera is positioned and screenshots taken",
+    "DownloadLinkInstall": "https://github.com/Pistachio-dev/InstaxFFXIV/releases/download/0.1.0.0_release/Instax.zip",
+    "DownloadLinkUpdate": "https://github.com/Pistachio-dev/InstaxFFXIV/releases/download/0.1.0.0_release/Instax.zip",
+    "LastUpdate": 1797368314,
+    "InternalName": "Instax"
+  }
+]
