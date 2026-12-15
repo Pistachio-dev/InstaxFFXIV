@@ -19,6 +19,7 @@
     "DownloadLinkInstall": "https://github.com/Pistachio-dev/InstaxFFXIV/releases/download/0.1.1.0_release/Instax.zip",
     "DownloadLinkUpdate": "https://github.com/Pistachio-dev/InstaxFFXIV/releases/download/0.1.1.0_release/Instax.zip",
     "LastUpdate": 1797369576,
-    "InternalName": "Instax"
+    "InternalName": "Instax",
+    "IconUrl": "https://raw.githubusercontent.com/Pistachio-dev/InstaxFFXIV/refs/heads/master/Instax/instaxIcon.png"
   }
 ]
