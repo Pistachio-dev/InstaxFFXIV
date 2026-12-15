@@ -8,7 +8,7 @@ jobs:
         permissions:
             contents: write
         with:
-            internalPluginName: "Instapix"
+            internalPluginName: "Instax"
             target_repo: ${{github.action_repository}}
         secrets:
             token: ${{secrets.GITHUB_TOKEN}}
