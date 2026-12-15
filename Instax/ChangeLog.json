@@ -1,0 +1,8 @@
+[
+  {
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ChangeLog": "- Updated how camera is positioned and screenshots taken",
+    "IsTest": false
+  }
+]
